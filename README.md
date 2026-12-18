@@ -20,12 +20,11 @@ Create a room, invite your friends, share YouTube videos, and enjoy a synchroniz
 
 | Category | Technology |
 |---|---|
-| Frontend | [React.js / Your frontend framework] |
-| Styling | [Tailwind CSS / Your styling solution] |
-| Backend | [Node.js / Your backend framework] |
-| Real-Time Communication | [Socket.IO / WebSockets, if used] |
+| Frontend | [React.js] |
+| Styling | [Tailwind CSS] |
+| Backend | [Node.js] |
+| Real-Time Communication | [Socket.IO / WebSockets] |
 | Video Integration | YouTube IFrame Player API |
-| Database | [Your database] |
 | Version Control | Git & GitHub |
 
 ## 🏗️ Application Workflow
